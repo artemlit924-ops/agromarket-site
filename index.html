@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Агромаркет</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="aur" aria-hidden="true">
+<i style="--c:#1fae64;--t:14s;--x:30vw;--y:20vh;top:-30vmax;left:-20vmax"></i>
+<i style="--c:#63e6c0;--t:18s;--x:-30vw;--y:30vh;top:20vh;right:-40vmax"></i>
+<i style="--c:#c9752f;--t:22s;--x:25vw;--y:-25vh;bottom:-40vmax;left:-10vmax"></i></div>
+<canvas id="seeds" aria-hidden="true"></canvas>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs id="defs"></defs></svg>
+
+<nav class="glass liquid"><b>Агро✿Маркет</b><div><a class="x" href="#range">Асортимент</a><a class="x" href="#photos">Фото</a><a href="#visit">Візит</a></div></nav>
+
+<header class="wrap hero">
+<div>
+<h1><span style="--w:.1s">Насіння.</span><span style="--w:.25s">Добрива.</span><span style="--w:.4s"><em>Зоотовари.</em></span></h1>
+<p class="lead">Агромагазин для городу, саду та домашніх улюбленців: від пакетика кропу до корму й повідця.</p>
+<div class="row"><a class="btn main" href="#range">Дивитись асортимент</a><a class="btn glass" href="https://maps.app.goo.gl/ZGhR6cgpjvGZVaR66" target="_blank" rel="noopener">Прокласти маршрут ↗</a></div>
+</div>
+<div class="stage">
+<img src="img/counter.jpg" alt="Каса та полиці всередині Агромаркету">
+<div id="lens" title="Перетягніть лінзу"></div>
+<div class="chip glass" style="right:-4px;top:-10px"><b>5,0 ★</b>10 відгуків у Google</div>
+<div class="chip glass" style="left:-4px;bottom:18px;animation-delay:-2s"><b>до 19:00</b>за даними Google Maps</div>
+</div>
+</header>
+
+<div class="mq glass" aria-label="Бренди на полицях"><div id="mq"></div></div>
+
+<main class="wrap">
+<section id="range"><h2>Усе з наших полиць</h2>
+<div class="bento">
+<article class="card big"><img src="img/rows.jpg" alt="Стелажі з насінням"><div class="glass"><h3>Насіння</h3><p>Овочі та зелень цілими стінами</p></div></article>
+<article class="card"><img src="img/fert.jpg" alt="Добрива на полицях"><div class="glass"><h3>Добрива</h3><p>Живлення та захист рослин</p></div></article>
+<article class="card"><img src="img/pet.jpg" alt="Корми для тварин"><div class="glass"><h3>Корми</h3><p>Для котів і собак</p></div></article>
+<article class="card"><img src="img/collars.jpg" alt="Шлейки та повідці"><div class="glass"><h3>Амуніція</h3><p>Шлейки, повідці, нашийники</p></div></article>
+<article class="card"><img src="img/litter.jpg" alt="Наповнювачі"><div class="glass"><h3>Наповнювачі</h3><p>Для котячого туалету</p></div></article>
+<article class="card big"><img src="img/clothes.jpg" alt="Одяг для собак"><div class="glass"><h3>Одяг для улюбленців</h3><p>Жилетки, комбінезони, куртки</p></div></article>
+</div></section>
+
+<section><h2>Що вам потрібно?</h2>
+<div class="tabs glass" role="tablist"><span id="pill"></span>
+<button role="tab" aria-selected="true">Город і сад</button><button role="tab" aria-selected="false">Улюбленці</button><button role="tab" aria-selected="false">Для дому</button></div>
+<div id="panel" class="glass" role="tabpanel"></div></section>
+
+<section id="photos"><h2>Зазирніть усередину</h2>
+<div class="gal" id="gal">
+<button><img src="img/aisle.jpg" alt="Прохід між стелажами з насінням"></button>
+<button><img src="img/seeds.jpg" alt="Стенд із насінням овочів"></button>
+<button><img src="img/pet.jpg" alt="Відділ кормів"></button>
+<button><img src="img/entrance.jpg" alt="Вхід до магазину"></button>
+<button><img src="img/litter.jpg" alt="Стелаж із наповнювачами"></button>
+<button><img src="img/collars.jpg" alt="Амуніція та насіння"></button>
+</div>
+<div class="row ctl"><button class="btn glass" id="prev" aria-label="Назад">←</button><button class="btn glass" id="next" aria-label="Далі">→</button></div></section>
+
+<section id="visit"><h2>Завітайте до нас</h2>
+<div class="visit glass">
+<img src="img/front.jpg" alt="Фасад із вивіскою «Зоотовари, насіння»">
+<div><div class="stars" aria-label="5 з 5"><i style="--w:0s">★</i><i style="--w:.15s">★</i><i style="--w:.3s">★</i><i style="--w:.45s">★</i><i style="--w:.6s">★</i></div>
+<p>5,0 з 10 відгуків у Google</p>
+<p class="lead">Шукайте жовтий будинок із зеленою вивіскою «Зоотовари · Насіння». Зачиняємось о 19:00, у святкові дні графік краще уточнити.</p>
+<div class="row"><a class="btn main" href="https://maps.app.goo.gl/ZGhR6cgpjvGZVaR66" target="_blank" rel="noopener">Відкрити в Google Maps ↗</a></div></div>
+</div></section>
+</main>
+<footer>Агромаркет · насіння, горщики, добрива, зоотовари</footer>
+<div class="dock glass liquid"><a class="btn main" href="https://maps.app.goo.gl/ZGhR6cgpjvGZVaR66" target="_blank" rel="noopener">Маршрут і дзвінок</a><a class="btn" href="#photos">Фото</a></div>
+<dialog id="box" aria-label="Фото"><img alt=""></dialog>
+<script src="script.js"></script>
+</body>
+</html>
